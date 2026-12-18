@@ -2,6 +2,29 @@
 
 # FPGA Implementation of a Security Module as Open Source
 
+> [!WARNING]
+> **This repository is deprecated and no longer maintained.**
+> Development of FISMOS continues at **<https://github.com/schubi93/FISMOS>**.
+> Please open issues and pull requests there.
+
+## Status
+
+FISMOS was developed between 2021 and 2023 as part of the master's thesis
+(MAPR) of Philipp Schubaur at [HSA_innos](https://hsainnos.de), Hochschule Augsburg.
+This repository keeps that state unchanged as a reference for the publications listed below.
+
+The successor repository builds on this code and brings it up to date, among others:
+
+* Toolchain and setup guides for Ubuntu 26.04 LTS, Icarus Verilog 12 and a current RISC-V GCC
+* AMD Vivado 2026.2 instead of Vivado 2020.x / 2021.2
+* PicoRV32 updated to its final upstream state
+* Zynq block design for the PYNQ-Z2 as reproducible Tcl script (`make bd`)
+* Tested on hardware with a Python example that accesses FISMOS from Linux on the ARM cores
+
+If you want to cite FISMOS, the BibTeX entries below remain valid.
+
+---
+
 ## Overview
 
 * [Getting Started](getting_started/Readme.md): Scripts to get you set up for Development
